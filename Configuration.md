@@ -112,10 +112,36 @@ advanced:
     new_pvp:
       attack_speed: 4
     modifiers:
-      old_swords_damage: 1
-      old_shovels_damage: -0.5
-      old_axes_damage: -2
-      old_pickaxes_damage: 1
+      netherite_sword: 1
+      diamond_sword: 1
+      golden_sword: 1
+      iron_sword: 1
+      stone_sword: 1
+      wooden_sword: 1
+      netherite_shovel: 0.5
+      diamond_shovel: 0.5
+      golden_shovel: 0.5
+      iron_shovel: 0.5
+      stone_shovel: 0.5
+      wooden_shovel: 0.5
+      netherite_axe: -2
+      diamond_axe: -2
+      golden_axe: -2
+      iron_axe: -2
+      stone_axe: -2
+      wooden_axe: -2
+      netherite_pickaxe: 1
+      diamond_pickaxe: 1
+      golden_pickaxe: 1
+      iron_pickaxe: 1
+      stone_pickaxe: 1
+      wooden_pickaxe: 1
+      netherite_hoe: 0
+      diamond_hoe: 0
+      golden_hoe: 0
+      iron_hoe: 0
+      stone_hoe: 0
+      wooden_hoe: 0
     old_regen:
       frequency: 3
       amount: 1
