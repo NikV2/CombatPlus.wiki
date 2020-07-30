@@ -1,4 +1,3 @@
-```yaml
 # +----------------------------------------------------------------------------------------------+
 # |                                                                                              |
 # |                                           Combat Plus                                        |
@@ -159,8 +158,15 @@ disable_offhand:
 # Should we make Enchanted Golden Apples craftable again?
 enchanted_golden_apple_crafting: false
 
-# Would you like Combat Plus to send an Actionbar message to the Attacker indicating the Target's Health and Damage Dealt?
-healthbar: true
+# Healthbar Properties
+healthbar:
+
+  # Would you like Combat Plus to send an Actionbar message to the Attacker indicating the Target's Health and Damage Dealt?
+  enabled: true
+
+  # Worlds listed below will be ignored from applying the above features
+  disabled_worlds:
+    - example_world
 
 # Fixes properties
 fixes:
@@ -218,4 +224,3 @@ advanced_settings:
     exhaustion: 3
   base_player_health: 20
   fishing_rod_knockback_damage: 0.01
-```
