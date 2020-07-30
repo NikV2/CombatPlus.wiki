@@ -1,3 +1,4 @@
+```yaml
 # +----------------------------------------------------------------------------------------------+
 # |                                                                                              |
 # |                                           Combat Plus                                        |
@@ -224,3 +225,4 @@ advanced_settings:
     exhaustion: 3
   base_player_health: 20
   fishing_rod_knockback_damage: 0.01
+```
