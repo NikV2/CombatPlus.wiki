@@ -169,6 +169,48 @@ healthbar:
   disabled_worlds:
     - example_world
 
+# CombatLog Properties
+combatlog:
+
+  # Would you like to enable the Combat Log?
+  enabled: true
+
+  # How long should players be tagged? (In seconds)
+  cooldown: 15
+
+  # Should players get tagged when fighting Mobs?
+  mobs: false
+
+  # Should players get tagged if they shoot players with projectiles?
+  projectiles: true
+
+  # Should Combat Plus send an Actionbar message to the player?
+  actionbar: true
+
+  # Should Combat Plus broadcast when a player dies due to logging out when tagged?
+  broadcast: true
+
+  # Should we disable the tagged player's flight?
+  disable_fly: true
+
+  # Should we prevent tagged players from Teleporting?
+  prevent_teleportations: true
+
+  # Should we prevent tagged players from Dropping Items?
+  prevent_dropping_items: true
+
+  # Should we prevent tagged players from Picking Up Items?
+  prevent_picking_items: true
+  commands:
+
+    # Should we prevent tagged players from Using Commands?
+    enabled: true
+
+    # Commands listed below will not be blocked from tagged players
+    excluded:
+      - /heal
+      - /feed
+
 # Fixes properties
 fixes:
 
