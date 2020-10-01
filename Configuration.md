@@ -201,6 +201,8 @@ combatlog:
 
   # Should we prevent tagged players from Picking Up Items?
   prevent_picking_items: true
+
+  # CombatLog Command Properties
   commands:
 
     # Should we prevent tagged players from Using Commands?
