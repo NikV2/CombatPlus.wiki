@@ -79,10 +79,10 @@ combat:
   disabled_worlds:
     - example_world
 
-# Golden apple cooldown properties
-golden_apple_cooldown:
+# Cooldown Properties
+cooldowns:
 
-  # Golden Apple
+  # Golden Apple Cooldown
   golden_apple:
 
     # Should we enable this?
@@ -91,10 +91,14 @@ golden_apple_cooldown:
     # Cooldown in seconds
     cooldown: 20
 
-    # Should the cooldown be sent in an Actionbar Message?
+    # Should the cooldown get sent in an Actionbar Message?
     actionbar: true
 
-  # Enchanted Golden Apple
+    # Worlds listed below will be ignored from applying the above features
+    disabled_worlds:
+      - example_world
+
+  # Enchanted Golden Apple Cooldown
   enchanted_golden_apple:
 
     # Should we enable this?
@@ -106,25 +110,25 @@ golden_apple_cooldown:
     # Should the cooldown be sent in an Actionbar Message?
     actionbar: true
 
-  # Worlds listed below will be ignored from applying the above features
-  disabled_worlds:
-    - example_world
+    # Worlds listed below will be ignored from applying the above features
+    disabled_worlds:
+      - example_world
 
-# Enderpearl cooldown properties
-enderpearl_cooldown:
+  # Enderpearl Cooldown
+  enderpearl:
 
-  # Should we enable this?
-  enabled: true
+    # Should we enable this?
+    enabled: true
 
-  # Cooldown in seconds
-  cooldown: 10
+    # Cooldown in seconds
+    cooldown: 10
 
-  # Should the cooldown be sent in an Actionbar Message?
-  actionbar: true
+    # Should the cooldown be sent in an Actionbar Message?
+    actionbar: true
 
-  # Worlds listed below will be ignored from applying the above features
-  disabled_worlds:
-    - example_world
+    # Worlds listed below will be ignored from applying the above features
+    disabled_worlds:
+      - example_world
 
 # Fishing rod knockback properties
 fishing_rod_knockback:
@@ -212,12 +216,6 @@ combatlog:
     excluded:
       - /heal
       - /feed
-
-# Fixes properties
-fixes:
-
-  # Improves Projectile Velocity
-  projectile_fixer: true
 
 # Player health properties
 custom_player_health:
